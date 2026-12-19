@@ -4,19 +4,7 @@
       "id": "fireplace",
       "name": "Fireplace",
       "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/fireplace.mp4",
-      "size_mb": 25
-    },
-    {
-      "id": "rain-window",
-      "name": "Rain on Window",
-      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/rain-window.mp4",
-      "size_mb": 30
-    },
-    {
-      "id": "ocean",
-      "name": "Ocean Waves",
-      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/ocean.mp4",
-      "size_mb": 28
+      "size_mb": 22
     }
   ]
 }
