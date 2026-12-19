@@ -4,7 +4,64 @@
       "id": "fireplace",
       "name": "Fireplace",
       "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/fireplace.mp4",
-      "size_mb": 22
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/fireplace.jpg",
+      "size_mb": 16
+    },
+    {
+      "id": "cozy-library",
+      "name": "Cozy Library Cat",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/cozy-library.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/cozy-library.jpg",
+      "size_mb": 3
+    },
+    {
+      "id": "snow-forest",
+      "name": "Snow Forest",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/snow-forest.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/snow-forest.jpg",
+      "size_mb": 4
+    },
+    {
+      "id": "city-night",
+      "name": "City Night Rain",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/city-night.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/city-night.jpg",
+      "size_mb": 6
+    },
+    {
+      "id": "waterfall-window",
+      "name": "Waterfall Window",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/waterfall-window.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/waterfall-window.jpg",
+      "size_mb": 4
+    },
+    {
+      "id": "night-arches",
+      "name": "Night Arches",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/night-arches.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/night-arches.jpg",
+      "size_mb": 1
+    },
+    {
+      "id": "misty-garden",
+      "name": "Misty Garden Tea",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/misty-garden.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/misty-garden.jpg",
+      "size_mb": 4
+    },
+    {
+      "id": "rainy-street",
+      "name": "Rainy Street Window",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/rainy-street.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/rainy-street.jpg",
+      "size_mb": 3
+    },
+    {
+      "id": "pirate-ship",
+      "name": "Pirate Ship Window",
+      "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/pirate-ship.mp4",
+      "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/pirate-ship.jpg",
+      "size_mb": 5
     }
   ]
 }
