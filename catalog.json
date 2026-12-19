@@ -1,6 +1,6 @@
 {
   "videos": [
-    {"id": "fireplace", "name": "Fireplace", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/fireplace.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/image.jpeg", "size_mb": 16},
+    {"id": "fireplace", "name": "Fireplace", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/fireplace.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/image.jpeg", "size_mb": 7},
     {"id": "cozy-library", "name": "Cozy Library Cat", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/cozy-library.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1136.jpeg", "size_mb": 3},
     {"id": "snow-forest", "name": "Snow Forest", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/snow-forest.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1141.jpeg", "size_mb": 4},
     {"id": "city-night", "name": "City Night Rain", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/city-night.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1137.jpeg", "size_mb": 6},
@@ -9,6 +9,8 @@
     {"id": "misty-garden", "name": "Misty Garden Tea", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/misty-garden.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1139.jpeg", "size_mb": 4},
     {"id": "rainy-street", "name": "Rainy Street Window", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/rainy-street.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1138.jpeg", "size_mb": 3},
     {"id": "pirate-ship", "name": "Pirate Ship Window", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/pirate-ship.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1143.jpeg", "size_mb": 5},
-    {"id": "rainy-window-nyc", "name": "Rainy Window NYC", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/rainy-window-nyc.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/rainy-window-nyc-poster.jpeg", "size_mb": 3}
+    {"id": "rainy-window-nyc", "name": "Rainy Window NYC", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/rainy-window-nyc.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/rainy-window-nyc-poster.jpeg", "size_mb": 3},
+    {"id": "nyc-rain-window", "name": "NYC Rain Window", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/nyc-rain-window.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/nyc-rain-window-poster.jpeg", "size_mb": 3},
+    {"id": "cozy-cabin-fireplace-snow", "name": "Cozy Cabin Fireplace Snow", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/cozy-cabin-fireplace-snow.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/cozy-cabin-fireplace-snow-poster.jpeg", "size_mb": 5}
   ]
 }
