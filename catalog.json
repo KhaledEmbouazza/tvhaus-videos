@@ -8,6 +8,7 @@
     {"id": "night-arches", "name": "Night Arches", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/night-arches.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1142.jpeg", "size_mb": 1},
     {"id": "misty-garden", "name": "Misty Garden Tea", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/misty-garden.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1139.jpeg", "size_mb": 4},
     {"id": "rainy-street", "name": "Rainy Street Window", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/rainy-street.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1138.jpeg", "size_mb": 3},
-    {"id": "pirate-ship", "name": "Pirate Ship Window", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/pirate-ship.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1143.jpeg", "size_mb": 5}
+    {"id": "pirate-ship", "name": "Pirate Ship Window", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/pirate-ship.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/IMG_1143.jpeg", "size_mb": 5},
+    {"id": "rainy-window-nyc", "name": "Rainy Window NYC", "url": "https://github.com/KhaledEmbouazza/tvhaus-videos/releases/download/videos-v1/rainy-window-nyc.mp4", "poster": "https://raw.githubusercontent.com/KhaledEmbouazza/tvhaus-videos/main/posters/rainy-window-nyc-poster.jpeg", "size_mb": 3}
   ]
 }
